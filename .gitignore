@@ -1,0 +1,19 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+
+# Output of `go build`
+*.out
+
+# IDE/editor settings
+.vscode/
+.idea/
+*.swp
+
+# Go build cache
+bin/
+vendor/
